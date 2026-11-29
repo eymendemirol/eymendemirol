@@ -1,6 +1,6 @@
 # Hi, I'm Eymen 👋
 
-**Computer Systems student at [Riga Technical University](https://www.rtu.lv/en)** · full-stack developer · heading toward **cybersecurity**
+**Computer Systems student at [Riga Technical University](https://www.rtu.lv/en)** · AI-assisted product builder · heading toward **cybersecurity**
 
 📍 Riga, Latvia · 💼 Open to part-time internships in Riga
 
@@ -8,39 +8,32 @@
 
 ## What I've built
 
-My main projects are live products, so their source code is private. Here's what they do and how they're built. I'm happy to walk through the code in an interview.
+I build products with AI coding agents. I decide what to build, plan the features, direct the agents, test the result and get it live. My main projects are live products, so their source code is private. Here's what they do.
 
 ### ⏱️ [CronSpark](https://cronspark.com): cron job & uptime monitoring SaaS
 Calls developers' HTTP endpoints on a schedule, with execution logs, uptime monitors, public status pages and failure alerts.
 
-- **Security:** SSRF protection that checks every request *and every redirect hop* against private, loopback, link-local / cloud-metadata and IPv4-mapped IPv6 ranges. Connections are pinned to the checked IP so DNS rebinding can't get through.
-- **Infrastructure:** web app, BullMQ workers, PostgreSQL, Redis and nginx with Let's Encrypt TLS, all on a self-managed Ubuntu VPS with Docker Compose.
-- **Developer experience:** versioned REST API with API keys and a CLI published on npm ([`cronspark-cli`](https://www.npmjs.com/package/cronspark-cli)).
+- **Security from the start:** refuses requests to private and internal network addresses (SSRF protection), including through redirects and DNS tricks.
+- **Runs on my own server:** an Ubuntu VPS with Docker (web app, background workers, database, nginx with HTTPS).
+- **For developers:** a REST API and a command-line tool on npm ([`cronspark-cli`](https://www.npmjs.com/package/cronspark-cli)).
 
-`Next.js` `TypeScript` `PostgreSQL` `Prisma` `Redis` `BullMQ` `Docker` `nginx` `Stripe` `Clerk`
+`Next.js` `PostgreSQL` `Redis` `Docker`
 
 ### 🧩 [Reduct: Task Paralysis](https://apps.apple.com/app/id6806657448) (iOS, on the App Store)
-Breaks a task you keep putting off into tiny physical steps on a visual map. I wrote the whole codebase. My teammate led product ideas and testing.
+Breaks a task you keep putting off into tiny physical steps on a visual map. Two-person team: I led development with AI coding agents, and my teammate handled product ideas and testing.
 
-- **Server-side LLM proxy** (Supabase Edge Function): keeps API keys off the device, checks subscription status and screens crisis-related input before anything is generated.
-- **Database:** 23 migrations with row-level security policies, plus full account and data deletion.
-- **Subscriptions** with RevenueCat.
+- AI requests go through a server-side function, so API keys never reach the phone. It also checks the subscription and filters crisis-related input before generating anything.
+- In-app subscriptions, database access rules and full account/data deletion.
 
-`React Native` `Expo` `TypeScript` `Supabase` `PostgreSQL` `LLM API` `RevenueCat`
+`React Native` `Expo` `Supabase` `LLM API`
 
 ---
 
-## Tech I use
-
-**Languages:** TypeScript · JavaScript · SQL · Python
-**Web & mobile:** Next.js · React · React Native (Expo) · Node.js · Tailwind CSS
-**Back end & infra:** PostgreSQL · Prisma · Redis · Supabase · Docker · nginx · Linux
-**Workflow:** Git · AI-assisted development (Claude Code)
-
 ## Right now
 
-- 🎓 First year of Computer Systems at RTU
-- 🔐 Learning cybersecurity fundamentals: networking, Linux and web application security
+- 🎓 First year of Computer Systems at RTU, learning programming fundamentals
+- 🤖 Building with AI coding agents (Claude Code)
+- 🔐 Starting to learn cybersecurity: networking, Linux and web security
 
 ## Contact
 
