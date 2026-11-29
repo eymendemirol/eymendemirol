@@ -28,11 +28,6 @@ Breaks a task you keep putting off into tiny physical steps on a visual map. I w
 
 `React Native` `Expo` `TypeScript` `Supabase` `PostgreSQL` `LLM API` `RevenueCat`
 
-### 🍽️ CronSpark Menu: multi-tenant QR menu platform
-Each business gets its own subdomain and manages its menu from an admin panel. Custom JWT sessions, bcrypt-hashed passwords, a super-admin panel and 38 menu languages.
-
-`Next.js` `TypeScript` `Prisma` `JWT`
-
 ---
 
 ## Tech I use
