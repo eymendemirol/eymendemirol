@@ -27,6 +27,15 @@ Breaks a task you keep putting off into tiny physical steps on a visual map. Two
 
 `React Native` `Expo` `Supabase` `LLM API`
 
+### Public projects
+
+| Project | What it is |
+|---|---|
+| [**Nutriline Recipe Calculator**](https://github.com/eymendemirol/nutriline_calculator_web) · [live](https://nutriline-calculator-web.vercel.app) | Animal-feed premix calculator: works out raw-material amounts for a batch and exports PDF reports and CSV files for weighing systems |
+| [**P2P Chat**](https://github.com/eymendemirol/P2P_Chat) | Serverless chat, file transfer and voice between two computers inside a private, encrypted Tailscale network |
+| [**Password Generator**](https://github.com/eymendemirol/PasswordGeneratorWithManager) | Secure password generator using cryptographic randomness. The README explains why its storage isn't safe yet and how I'd fix it |
+| [**Link Shortener**](https://github.com/eymendemirol/link-shortener) | FastAPI + SQLite URL shortener with click statistics |
+
 ---
 
 ## Right now
@@ -38,5 +47,3 @@ Breaks a task you keep putting off into tiny physical steps on a visual map. Two
 ## Contact
 
 Best way to reach me: [LinkedIn](https://www.linkedin.com/in/eymen-demirol-820270296/)
-
-*The public repositories below are earlier learning projects from when I started programming.*
